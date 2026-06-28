@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.py[cod]
+*.h5
+*.pkl
+data/digit_model*
+venv/
+.venv/
+logs/
+output/
+.DS_Store
+.pytest_cache/
+.coverage
+dist/
+build/
+*.egg-info/
